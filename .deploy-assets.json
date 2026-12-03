@@ -1,5 +1,20 @@
 {
   "now": [
+    "Admin-By0gZddE.js",
+    "clean.worklet-C_KIi0cW.js",
+    "data-DoMwDIn-.js",
+    "ear.worker-Y2NOirfQ.js",
+    "index-Bn268Nid.css",
+    "index-Bnl8XEKO.js",
+    "lamejs-DxgK9G4m.js",
+    "ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm",
+    "recScan-COY6CXNc.js",
+    "Tahlil-CpjLz4M5.js",
+    "tap.worklet-CTOSC8yf.js",
+    "Tasmik-DRYAI0J4.js",
+    "workbox-window.prod.es5-Bd17z0YL.js"
+  ],
+  "before": [
     "Admin-XLzLcCAN.js",
     "clean.worklet-C_KIi0cW.js",
     "data-DoMwDIn-.js",
@@ -12,21 +27,6 @@
     "Tahlil-C9MWBNPA.js",
     "tap.worklet-CTOSC8yf.js",
     "Tasmik-D39WCOTT.js",
-    "workbox-window.prod.es5-Bd17z0YL.js"
-  ],
-  "before": [
-    "Admin-BCDc5pxx.js",
-    "clean.worklet-C_KIi0cW.js",
-    "data-DoMwDIn-.js",
-    "ear.worker-Y2NOirfQ.js",
-    "index-Bn268Nid.css",
-    "index-DYOg8RS6.js",
-    "lamejs-DxgK9G4m.js",
-    "ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm",
-    "recScan-C95ne-uB.js",
-    "Tahlil-BxXCjWax.js",
-    "tap.worklet-CTOSC8yf.js",
-    "Tasmik-CrwM1Xwu.js",
     "workbox-window.prod.es5-Bd17z0YL.js"
   ]
 }
